@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Software Engineer & Android Developer<br>Passionate about AI, Linux, cybersecurity , graphic design , and building creative projects.<br>Experienced with Python, Android development, and system customization.<br>Always exploring new technologies and turning ideas into real applications.
 
 
